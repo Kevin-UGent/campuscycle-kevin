@@ -168,6 +168,10 @@ export function BookingForm(props: BookingFormProps) {
 
         <SlotPicker slots={slots} selected={values.timeSlot} error={errors.timeSlot} />
 
+        <Notice>
+          <p>{MADE_UP_DATA_NOTICE}</p>
+        </Notice>
+
         <div className="grid gap-2">
           <Label htmlFor="name">
             Your name <span className="font-normal text-ink-soft">(required)</span>
@@ -238,10 +242,6 @@ export function BookingForm(props: BookingFormProps) {
             defaultValue=""
           />
         </div>
-
-        <Notice>
-          <p>{MADE_UP_DATA_NOTICE}</p>
-        </Notice>
 
         <BookingSubmitButton />
       </SentValues>
